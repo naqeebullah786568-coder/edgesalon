@@ -1,0 +1,6 @@
+{
+  "name": "Salon & Barber Shop",
+  "description": "A elegant and modern salon and barber shop web application featuring a service catalog, fully functional appointment booking system, hairstyle gallery, before/after viewer, active promotional deals, and contact details.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
